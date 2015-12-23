@@ -1,0 +1,8 @@
+Notes: 
+
+Things to check for using new CyberShake models [rup_scenario_id = 6 or ERF_ID = 36], each initialization points is a hypocenter and only one slip distribution is assigned to each nucleation point. Before is that several hypocenters and for each hypocenter there are several slip distributions, but now everything becomes one realization of the rupture process. 
+
+In utils.py 
+Check function ExtractRups(), ExtractListGen (optional for now), rup_gen(), im_gen() where the program/SQL read database 'Rupture_Variations' to get the rupture variation information. 
+Idea is to treat one rupture variation as one hypocenter, and only one slip distribution is assigned to that hypocenter, then later you can still do the traditional ABF analysis, but you cannot compare with previous CyberShake for slip and hypocenter differences, but you can compute the improve of the aleatory uncertainty in NGA14 by presenting the (sigma_m, and sigma_b, and sigma_a).
+
