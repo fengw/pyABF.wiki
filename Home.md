@@ -8,7 +8,7 @@ Idea is to treat one rupture variation as one hypocenter, and only one slip dist
 
 **Question:**
  
--Why the run takes more time?
--How the hypocenter depth in each rupture variation is taken care of?
+ - Why the run takes more time?
+ - How the hypocenter depth in each rupture variation is taken care of?
 
 
