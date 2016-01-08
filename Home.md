@@ -10,7 +10,10 @@ Idea is to treat one rupture variation as one hypocenter, and only one slip dist
 
 **Question:**
  
- - Why the run takes more time?
+ - Why the run takes more time of NGA14 models with new CyberShake model but normal for old CyberShake model?
  - How the hypocenter depth in each rupture variation is taken care of?
 
+###Thing To Do in January
 
+  * Run old CyberShake Models with NGA14 to produce sigmas (tables) and factor figures 
+  * speed up the calculation of new CyberShake with NGA14 and NGA08
